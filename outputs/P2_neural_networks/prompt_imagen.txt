@@ -1,0 +1,7 @@
+PROMPT PRINCIPAL:
+Modern flat design illustration of Redes Neuronales, vibrant gradient colors, Kurzgesagt style, isometric perspective, educational infographic, bright and colorful, engaging
+
+PROMPT NEGATIVO:
+realistic photo, dark, scary, black image, low quality, boring, text
+
+ESTILO: educational illustration

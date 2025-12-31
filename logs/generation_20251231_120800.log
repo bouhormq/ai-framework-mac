@@ -1,0 +1,212 @@
+
+============================================================
+FRAMEWORK DE GENERACIÓN MULTIMODAL
+============================================================
+
+Verificando dependencias...
+  ✓ Ollama OK
+  ✓ Modelo llama3.2:3b OK
+
+⚠ Se encontraron 30 paquetes existentes.
+
+¿Qué deseas hacer?
+  1) Limpiar todo y empezar de nuevo
+  2) Saltar los existentes
+  3) Sobrescribir todo
+  0) Cancelar
+
+Opción [0-3]: ✓ Outputs anteriores eliminados
+
+¿Continuar? (s/n): Generando 30 paquetes...
+
+──────────────────────────────────────────────────
+📚 Retropropagación → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_backpropagation (513 palabras)
+  Progreso: 1/30
+──────────────────────────────────────────────────
+📚 Retropropagación → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_backpropagation (706 palabras)
+  Progreso: 2/30
+──────────────────────────────────────────────────
+📚 Retropropagación → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_backpropagation (561 palabras)
+  Progreso: 3/30
+──────────────────────────────────────────────────
+📚 Arquitectura Transformer → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_transformers (743 palabras)
+  Progreso: 4/30
+──────────────────────────────────────────────────
+📚 Arquitectura Transformer → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_transformers (593 palabras)
+  Progreso: 5/30
+──────────────────────────────────────────────────
+📚 Arquitectura Transformer → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_transformers (544 palabras)
+  Progreso: 6/30
+──────────────────────────────────────────────────
+📚 Mecanismo de Atención → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_attention (764 palabras)
+  Progreso: 7/30
+──────────────────────────────────────────────────
+📚 Mecanismo de Atención → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_attention (554 palabras)
+  Progreso: 8/30
+──────────────────────────────────────────────────
+📚 Mecanismo de Atención → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_attention (500 palabras)
+  Progreso: 9/30
+──────────────────────────────────────────────────
+📚 Redes Neuronales → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_neural_networks (655 palabras)
+  Progreso: 10/30
+──────────────────────────────────────────────────
+📚 Redes Neuronales → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_neural_networks (517 palabras)
+  Progreso: 11/30
+──────────────────────────────────────────────────
+📚 Redes Neuronales → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_neural_networks (631 palabras)
+  Progreso: 12/30
+──────────────────────────────────────────────────
+📚 Descenso de Gradiente → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_gradient_descent (790 palabras)
+  Progreso: 13/30
+──────────────────────────────────────────────────
+📚 Descenso de Gradiente → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_gradient_descent (532 palabras)
+  Progreso: 14/30
+──────────────────────────────────────────────────
+📚 Descenso de Gradiente → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_gradient_descent (482 palabras)
+  Progreso: 15/30
+──────────────────────────────────────────────────
+📚 Sobreajuste → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_overfitting (739 palabras)
+  Progreso: 16/30
+──────────────────────────────────────────────────
+📚 Sobreajuste → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_overfitting (587 palabras)
+  Progreso: 17/30
+──────────────────────────────────────────────────
+📚 Sobreajuste → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_overfitting (530 palabras)
+  Progreso: 18/30
+──────────────────────────────────────────────────
+📚 Redes Convolucionales → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_cnn (788 palabras)
+  Progreso: 19/30
+──────────────────────────────────────────────────
+📚 Redes Convolucionales → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_cnn (410 palabras)
+  Progreso: 20/30
+──────────────────────────────────────────────────
+📚 Redes Convolucionales → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_cnn (501 palabras)
+  Progreso: 21/30
+──────────────────────────────────────────────────
+📚 Redes Recurrentes → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_rnn (847 palabras)
+  Progreso: 22/30
+──────────────────────────────────────────────────
+📚 Redes Recurrentes → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_rnn (529 palabras)
+  Progreso: 23/30
+──────────────────────────────────────────────────
+📚 Redes Recurrentes → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_rnn (616 palabras)
+  Progreso: 24/30
+──────────────────────────────────────────────────
+📚 IA Generativa → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_generative_ai (751 palabras)
+  Progreso: 25/30
+──────────────────────────────────────────────────
+📚 IA Generativa → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_generative_ai (590 palabras)
+  Progreso: 26/30
+──────────────────────────────────────────────────
+📚 IA Generativa → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_generative_ai (546 palabras)
+  Progreso: 27/30
+──────────────────────────────────────────────────
+📚 Ética en IA → P1
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P1_ai_ethics (552 palabras)
+  Progreso: 28/30
+──────────────────────────────────────────────────
+📚 Ética en IA → P2
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P2_ai_ethics (566 palabras)
+  Progreso: 29/30
+──────────────────────────────────────────────────
+📚 Ética en IA → P3
+──────────────────────────────────────────────────
+  → Generando texto...
+  ✓ Guardado: P3_ai_ethics (516 palabras)
+  Progreso: 30/30
+
+============================================================
+RESUMEN DE EJECUCIÓN
+============================================================
+  ✓ Completados: 30
+  ✗ Fallidos: 0
+  ⏱ Tiempo: 417.5s (7.0 min)
+
+  Outputs en: /Users/salim/Desktop/ai-framework-mac/outputs
+============================================================
+

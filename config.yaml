@@ -1,0 +1,212 @@
+# =============================================================================
+# CONFIGURACIÓN DEL FRAMEWORK DE GENERACIÓN MULTIMODAL ADAPTATIVO
+# Versión: 1.0 - Mac M2 Open Source
+# =============================================================================
+
+project:
+  name: "AI-Literacy-Framework"
+  version: "1.0"
+  language: "es"
+  author: "Framework Multimodal Adaptativo"
+
+# -----------------------------------------------------------------------------
+# MODELOS (100% Open Source)
+# -----------------------------------------------------------------------------
+models:
+  llm:
+    provider: "ollama"
+    model: "llama3.2:3b"  # Optimizado para Mac M2
+    fallback_model: "llama3.2:1b"  # Modelo más ligero si hay problemas
+    temperature: 0.7
+    max_tokens: 4096
+    context_length: 8192
+    
+  diffusion:
+    provider: "diffusers"
+    model: "stabilityai/sdxl-turbo"  # Rápido, buena calidad
+    steps: 4  # SDXL-Turbo necesita pocos pasos
+    guidance_scale: 0.0  # SDXL-Turbo no usa guidance
+    resolution: [1024, 1024]
+    device: "mps"  # Metal Performance Shaders para Mac
+    
+  tts:
+    provider: "coqui"
+    model: "tts_models/multilingual/multi-dataset/xtts_v2"
+    language: "es"
+    device: "cpu"  # TTS funciona mejor en CPU en Mac
+
+# -----------------------------------------------------------------------------
+# PERFILES DE AUDIENCIA (PERSONAS)
+# -----------------------------------------------------------------------------
+personas:
+  P1:
+    id: "P1"
+    nombre: "Experto/Ingeniero"
+    edad: "25-45 años"
+    conocimiento: "Alto (formación técnica en CS/ML)"
+    estilo_texto: "Académico, preciso, terminología técnica"
+    longitud_texto:
+      min: 1200
+      max: 1500
+    estilo_visual: "Diagramas técnicos, arquitecturas, grafos computacionales"
+    estilo_audio:
+      tono: "Profesional, neutral"
+      velocidad: 1.0
+      descripcion: "Podcast técnico, conferencia"
+    formato_preferido: "Artículo técnico con ecuaciones"
+    
+  P2:
+    id: "P2"
+    nombre: "Adolescente"
+    edad: "14-17 años"
+    conocimiento: "Básico-Medio (curioso, usuario de tecnología)"
+    estilo_texto: "Divulgativo, analogías cotidianas, narrativo"
+    longitud_texto:
+      min: 800
+      max: 1000
+    estilo_visual: "Flat design, colores vibrantes, estilo Kurzgesagt"
+    estilo_audio:
+      tono: "Entusiasta, dinámico"
+      velocidad: 1.05
+      descripcion: "YouTuber educativo"
+    formato_preferido: "Artículo de blog/video script"
+    
+  P3:
+    id: "P3"
+    nombre: "Niño"
+    edad: "8-10 años"
+    conocimiento: "Ninguno (primer contacto con IA)"
+    estilo_texto: "Cuento, personificación, vocabulario simple"
+    longitud_texto:
+      min: 400
+      max: 600
+    estilo_visual: "Ilustración infantil, acuarela, personajes amigables"
+    estilo_audio:
+      tono: "Cálido, pausado, narrador de cuentos"
+      velocidad: 0.9
+      descripcion: "Cuento antes de dormir"
+    formato_preferido: "Cuento ilustrado"
+
+# -----------------------------------------------------------------------------
+# CONCEPTOS DE IA A CUBRIR (10 conceptos)
+# -----------------------------------------------------------------------------
+conceptos:
+  - id: "backpropagation"
+    nombre: "Retropropagación"
+    nombre_en: "Backpropagation"
+    categoria: "Aprendizaje Profundo"
+    dificultad: 4
+    prerequisitos: ["neural_networks", "gradient_descent"]
+    
+  - id: "transformers"
+    nombre: "Arquitectura Transformer"
+    nombre_en: "Transformers"
+    categoria: "Arquitecturas"
+    dificultad: 5
+    prerequisitos: ["attention", "neural_networks"]
+    
+  - id: "attention"
+    nombre: "Mecanismo de Atención"
+    nombre_en: "Attention Mechanism"
+    categoria: "Arquitecturas"
+    dificultad: 4
+    prerequisitos: ["neural_networks"]
+    
+  - id: "neural_networks"
+    nombre: "Redes Neuronales"
+    nombre_en: "Neural Networks"
+    categoria: "Fundamentos"
+    dificultad: 3
+    prerequisitos: []
+    
+  - id: "gradient_descent"
+    nombre: "Descenso de Gradiente"
+    nombre_en: "Gradient Descent"
+    categoria: "Optimización"
+    dificultad: 3
+    prerequisitos: []
+    
+  - id: "overfitting"
+    nombre: "Sobreajuste"
+    nombre_en: "Overfitting"
+    categoria: "Problemas Comunes"
+    dificultad: 2
+    prerequisitos: ["neural_networks"]
+    
+  - id: "cnn"
+    nombre: "Redes Convolucionales"
+    nombre_en: "Convolutional Neural Networks"
+    categoria: "Arquitecturas"
+    dificultad: 4
+    prerequisitos: ["neural_networks"]
+    
+  - id: "rnn"
+    nombre: "Redes Recurrentes"
+    nombre_en: "Recurrent Neural Networks"
+    categoria: "Arquitecturas"
+    dificultad: 4
+    prerequisitos: ["neural_networks"]
+    
+  - id: "generative_ai"
+    nombre: "IA Generativa"
+    nombre_en: "Generative AI"
+    categoria: "Aplicaciones"
+    dificultad: 3
+    prerequisitos: ["neural_networks"]
+    
+  - id: "ai_ethics"
+    nombre: "Ética en IA"
+    nombre_en: "AI Ethics"
+    categoria: "Sociedad"
+    dificultad: 2
+    prerequisitos: []
+
+# -----------------------------------------------------------------------------
+# KPIs OBJETIVO
+# -----------------------------------------------------------------------------
+kpis:
+  fidelidad_conceptual:
+    target: 4.5
+    escala: "1-5"
+    descripcion: "Precisión técnica del contenido"
+    
+  coherencia_narrativa:
+    target: 4.7
+    escala: "1-5"
+    descripcion: "Consistencia entre modalidades"
+    
+  eficiencia_prompt:
+    target: 3
+    unidad: "iteraciones máximas"
+    descripcion: "Número de intentos para generar contenido aceptable"
+    
+  claridad:
+    target: 4.0
+    escala: "1-5"
+    descripcion: "Facilidad de comprensión por la audiencia"
+    
+  engagement:
+    target: 4.0
+    escala: "1-5"
+    descripcion: "Nivel de interés generado"
+
+# -----------------------------------------------------------------------------
+# RUTAS Y DIRECTORIOS
+# -----------------------------------------------------------------------------
+paths:
+  prompts: "prompts"
+  templates: "templates"
+  outputs: "outputs"
+  data: "data"
+  assets: "assets"
+  logs: "logs"
+
+# -----------------------------------------------------------------------------
+# CONFIGURACIÓN DE EJECUCIÓN
+# -----------------------------------------------------------------------------
+execution:
+  batch_size: 3  # Conceptos a procesar en paralelo
+  retry_attempts: 3
+  timeout_seconds: 300
+  save_intermediate: true
+  verbose: true

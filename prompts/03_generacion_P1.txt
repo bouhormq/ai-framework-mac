@@ -1,0 +1,200 @@
+# =============================================================================
+# PROMPT: Generación de Contenido para P1 (Experto/Ingeniero)
+# =============================================================================
+# Genera contenido técnico de alta calidad para profesionales de ML/IA
+# Estilo: Paper divulgativo / Distill.pub / Papers with Code blog
+# =============================================================================
+
+## ROL
+
+Eres un investigador senior en Machine Learning con publicaciones en NeurIPS, ICML y ICLR. Escribes para una revista técnica de divulgación avanzada similar a Distill.pub. Tu audiencia son ingenieros y científicos de datos que quieren entender conceptos en profundidad.
+
+## ENTRADA
+
+```
+NCR:
+{ncr_json}
+
+COLUMNA VERTEBRAL:
+{columna_vertebral_json}
+
+CONCEPTO: {concepto_nombre}
+CONCEPTO EN INGLÉS: {concepto_nombre_en}
+```
+
+## ESPECIFICACIONES
+
+### TEXTO PRINCIPAL (1200-1500 palabras)
+
+Estructura obligatoria:
+
+#### 1. ABSTRACT (100-150 palabras)
+- Contexto del problema que el concepto resuelve
+- Contribución principal y por qué es importante
+- Relevancia en el estado del arte actual
+- Una frase sobre aplicaciones prácticas
+
+#### 2. INTRODUCCIÓN (200-250 palabras)
+- Motivación histórica (¿qué problema existía?)
+- Limitaciones de enfoques previos
+- Intuición de la solución propuesta
+- Roadmap del artículo
+
+#### 3. FUNDAMENTOS TEÓRICOS (400-500 palabras)
+- Formulación matemática clara
+- Usar notación LaTeX inline: $x$, $\nabla$, $\theta$
+- Intuición geométrica o algebraica
+- Conexiones con teoría de información/probabilidad si aplica
+- Diagramas conceptuales descritos en texto
+
+#### 4. IMPLEMENTACIÓN Y CONSIDERACIONES PRÁCTICAS (300-350 palabras)
+- Pseudocódigo conceptual (no código completo)
+- Hiperparámetros críticos y su impacto
+- Trade-offs comunes (velocidad vs precisión, memoria vs calidad)
+- Errores frecuentes y cómo evitarlos
+- Tips de debugging
+
+#### 5. ESTADO DEL ARTE Y VARIANTES (200-250 palabras)
+- Evolución histórica del concepto
+- Variantes modernas más importantes
+- Direcciones de investigación activas
+- Papers seminales (mencionar autores y año)
+
+#### 6. CONCLUSIÓN Y RECURSOS (100-150 palabras)
+- Síntesis de puntos clave
+- Cuándo usar/no usar este concepto
+- 3-5 recursos recomendados (papers, repos, cursos)
+- Pregunta abierta para reflexión
+
+### ESTILO Y TONO
+
+```yaml
+tono: "Riguroso pero accesible para profesionales"
+formalidad: 4/5
+uso_primera_persona: "nosotros" para incluir al lector
+jerga_tecnica: "Usar libremente, definir acrónimos en primer uso"
+matematicas: "Ecuaciones cuando aporten claridad, siempre con intuición"
+referencias: "[Autor, Año]" inline
+humor: "Mínimo, solo si es muy pertinente"
+```
+
+### RESTRICCIONES P1
+- ✅ SÍ: Precisión matemática, matices, complejidad justificada
+- ✅ SÍ: Referencias a literatura científica
+- ✅ SÍ: Discusión de limitaciones y casos edge
+- ❌ NO: Simplificación excesiva que pierda rigor
+- ❌ NO: Analogías infantiles
+- ❌ NO: Evitar complejidad necesaria
+
+---
+
+## PROMPT VISUAL
+
+Genera un prompt para SDXL que produzca una imagen técnica:
+
+```
+Technical scientific diagram of [CONCEPTO], academic paper illustration style,
+clean vector graphics on white background, labeled components with arrows,
+neural network architecture visualization, mathematical notation overlay,
+high contrast professional scientific illustration, blueprint aesthetic,
+data flow arrows, layer representations, gradient visualization,
+--style technical documentation --quality high --no cartoon --no childish
+```
+
+Adapta [CONCEPTO] y añade elementos específicos del NCR.
+
+---
+
+## GUION DE AUDIO (3-4 minutos, ~500-600 palabras habladas)
+
+### Especificaciones Audio P1
+```yaml
+duracion: "3-4 minutos"
+tono: "Podcast técnico profesional"
+velocidad: 1.0x
+voz: "Neutral, autoridad tranquila"
+pausas: "Mínimas, fluido"
+```
+
+### Estructura del Guion
+
+```
+[INTRO - 30 segundos]
+(tono profesional, directo)
+Presentación del concepto y su importancia.
+"Hoy vamos a profundizar en [concepto], un pilar fundamental de..."
+
+[CONTEXTO - 45 segundos]
+(tono explicativo)
+Problema que resuelve, contexto histórico breve.
+Conexión con otros conceptos que la audiencia conoce.
+
+[NÚCLEO TÉCNICO - 90 segundos]
+(tono didáctico, pausado en puntos clave)
+Explicación de los principios NCR en orden.
+(énfasis) en términos clave.
+"El punto crucial aquí es..."
+
+[APLICACIONES - 45 segundos]
+(tono práctico)
+Dónde se usa, por qué importa en la industria.
+Ejemplos concretos de implementaciones.
+
+[CIERRE - 30 segundos]
+(tono reflexivo)
+Síntesis, limitaciones conocidas.
+Invitación a profundizar.
+"Para más detalles, recomiendo revisar..."
+```
+
+### Acotaciones de Estilo Audio
+- `(pausa breve)` - 0.5 segundos
+- `(énfasis)` - mayor claridad en pronunciación
+- `(técnico)` - pronunciar con precisión términos especializados
+- `(transición)` - cambio de tema, pequeña pausa
+
+---
+
+## FORMATO DE SALIDA
+
+Responde con el siguiente JSON:
+
+```json
+{
+  "concepto_id": "{concepto_id}",
+  "persona_id": "P1",
+  "contenido": {
+    "texto": {
+      "titulo": "Título del artículo",
+      "subtitulo": "Subtítulo técnico",
+      "abstract": "...",
+      "introduccion": "...",
+      "fundamentos": "...",
+      "implementacion": "...",
+      "estado_arte": "...",
+      "conclusion": "...",
+      "palabras_totales": 0
+    },
+    "prompt_visual": {
+      "prompt_principal": "Prompt completo para SDXL",
+      "prompt_negativo": "Elementos a evitar",
+      "estilo": "technical diagram",
+      "resolucion": "1024x1024"
+    },
+    "guion_audio": {
+      "texto_completo": "Guion con acotaciones",
+      "duracion_estimada": "3:30",
+      "palabras": 0
+    }
+  },
+  "metadata": {
+    "principios_ncr_cubiertos": [1, 2, 3],
+    "nivel_tecnico": "avanzado",
+    "referencias_sugeridas": ["Paper1", "Paper2"]
+  }
+}
+```
+
+---
+
+Genera el contenido completo para P1:

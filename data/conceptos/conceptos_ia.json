@@ -1,0 +1,234 @@
+{
+  "conceptos": [
+    {
+      "id": "backpropagation",
+      "nombre": "Retropropagación",
+      "nombre_en": "Backpropagation",
+      "categoria": "Aprendizaje Profundo",
+      "descripcion": "Algoritmo de optimización basado en el cálculo del gradiente de la función de pérdida respecto a los pesos de una red neuronal, propagando el error desde la salida hacia las capas anteriores mediante la aplicación recursiva de la regla de la cadena.",
+      "principios_clave": [
+        "Propagación del error hacia atrás",
+        "Regla de la cadena del cálculo",
+        "Ajuste proporcional de pesos",
+        "Iteración hasta convergencia"
+      ],
+      "metafora_sugerida": {
+        "P1": "Optimización en grafos computacionales",
+        "P2": "Aprender de los errores como en videojuegos",
+        "P3": "Robot que mejora dibujando cada día"
+      },
+      "aplicaciones": [
+        "Entrenamiento de redes neuronales",
+        "Deep learning",
+        "Reconocimiento de patrones"
+      ]
+    },
+    {
+      "id": "transformers",
+      "nombre": "Arquitectura Transformer",
+      "nombre_en": "Transformers",
+      "categoria": "Arquitecturas",
+      "descripcion": "Arquitectura de red neuronal basada exclusivamente en mecanismos de atención, eliminando la recurrencia y las convoluciones. Permite el procesamiento paralelo de secuencias y captura dependencias de largo alcance.",
+      "principios_clave": [
+        "Self-attention sobre toda la secuencia",
+        "Procesamiento paralelo",
+        "Codificación posicional explícita",
+        "Composición de capas de atención"
+      ],
+      "metafora_sugerida": {
+        "P1": "Atención multi-cabeza y matrices Q,K,V",
+        "P2": "ChatGPT que ve toda la frase a la vez",
+        "P3": "Mesa redonda donde todos hablan con todos"
+      },
+      "aplicaciones": [
+        "ChatGPT, Claude, LLMs",
+        "Traducción automática",
+        "Generación de texto"
+      ]
+    },
+    {
+      "id": "attention",
+      "nombre": "Mecanismo de Atención",
+      "nombre_en": "Attention Mechanism",
+      "categoria": "Arquitecturas",
+      "descripcion": "Operación que permite a un modelo asignar pesos diferenciales a distintas partes de la entrada según su relevancia para la tarea actual, calculando una combinación ponderada de valores.",
+      "principios_clave": [
+        "Selectividad: no todo es igual de importante",
+        "Contextualidad: importancia depende del contexto",
+        "Soft selection: gradual, no binario",
+        "Agregación ponderada"
+      ],
+      "metafora_sugerida": {
+        "P1": "Producto punto escalado y softmax",
+        "P2": "Resaltador que marca lo importante",
+        "P3": "Linterna mágica que brilla más en lo importante"
+      },
+      "aplicaciones": [
+        "Traducción con contexto",
+        "Análisis de sentimiento",
+        "Generación de imágenes"
+      ]
+    },
+    {
+      "id": "neural_networks",
+      "nombre": "Redes Neuronales",
+      "nombre_en": "Neural Networks",
+      "categoria": "Fundamentos",
+      "descripcion": "Modelo computacional inspirado en el cerebro biológico, compuesto por unidades de procesamiento (neuronas) organizadas en capas, conectadas mediante pesos ajustables.",
+      "principios_clave": [
+        "Neuronas: reciben, procesan, transmiten",
+        "Conexiones con pesos ajustables",
+        "Organización en capas",
+        "Activación no lineal"
+      ],
+      "metafora_sugerida": {
+        "P1": "Aproximadores universales de funciones",
+        "P2": "Cerebro artificial que aprende",
+        "P3": "Equipo de amigos pasándose mensajes"
+      },
+      "aplicaciones": [
+        "Reconocimiento de imágenes",
+        "Procesamiento de lenguaje",
+        "Predicción"
+      ]
+    },
+    {
+      "id": "gradient_descent",
+      "nombre": "Descenso de Gradiente",
+      "nombre_en": "Gradient Descent",
+      "categoria": "Optimización",
+      "descripcion": "Algoritmo de optimización iterativo que encuentra el mínimo de una función moviéndose en la dirección opuesta al gradiente, ajustando parámetros proporcionalmente a la tasa de aprendizaje.",
+      "principios_clave": [
+        "Dirección: hacia donde disminuye el error",
+        "Magnitud proporcional a la pendiente",
+        "Iteración hasta el mínimo",
+        "Learning rate controla velocidad"
+      ],
+      "metafora_sugerida": {
+        "P1": "Optimización convexa y convergencia",
+        "P2": "Bajar montaña con los ojos vendados",
+        "P3": "Juego de caliente/frío"
+      },
+      "aplicaciones": [
+        "Entrenamiento de ML",
+        "Optimización matemática",
+        "Ajuste de parámetros"
+      ]
+    },
+    {
+      "id": "overfitting",
+      "nombre": "Sobreajuste",
+      "nombre_en": "Overfitting",
+      "categoria": "Problemas Comunes",
+      "descripcion": "Fenómeno donde un modelo aprende los detalles y ruido de los datos de entrenamiento hasta el punto de afectar negativamente su capacidad de generalizar a datos nuevos.",
+      "principios_clave": [
+        "Memorización vs aprendizaje",
+        "Generalización como objetivo",
+        "Complejidad excesiva = riesgo",
+        "Validación con datos separados"
+      ],
+      "metafora_sugerida": {
+        "P1": "Sesgo-varianza y regularización",
+        "P2": "Memorizar respuestas vs entender",
+        "P3": "Conocer solo al perro del vecino"
+      },
+      "aplicaciones": [
+        "Diagnóstico de modelos",
+        "Regularización",
+        "Validación cruzada"
+      ]
+    },
+    {
+      "id": "cnn",
+      "nombre": "Redes Convolucionales",
+      "nombre_en": "Convolutional Neural Networks",
+      "categoria": "Arquitecturas",
+      "descripcion": "Arquitectura especializada en procesamiento de datos con estructura de rejilla (imágenes), que utiliza operaciones de convolución para detectar patrones locales invariantes a la posición.",
+      "principios_clave": [
+        "Filtros locales detectan patrones",
+        "Compartición de pesos",
+        "Jerarquía: de bordes a formas",
+        "Invariancia a la posición"
+      ],
+      "metafora_sugerida": {
+        "P1": "Kernels, pooling y feature maps",
+        "P2": "Detectores de caras de Instagram",
+        "P3": "Buscar a Wally con lupa"
+      },
+      "aplicaciones": [
+        "Visión por computador",
+        "Detección de objetos",
+        "Filtros de fotos"
+      ]
+    },
+    {
+      "id": "rnn",
+      "nombre": "Redes Recurrentes",
+      "nombre_en": "Recurrent Neural Networks",
+      "categoria": "Arquitecturas",
+      "descripcion": "Arquitectura diseñada para procesar secuencias, donde la salida de cada paso depende no solo de la entrada actual sino también del estado oculto que acumula información de pasos anteriores.",
+      "principios_clave": [
+        "Memoria de pasos anteriores",
+        "Procesamiento secuencial",
+        "Estado oculto acumula contexto",
+        "Recurrencia: misma operación repetida"
+      ],
+      "metafora_sugerida": {
+        "P1": "LSTM, GRU y vanishing gradients",
+        "P2": "Autocorrector que recuerda contexto",
+        "P3": "Leer un cuento recordando personajes"
+      },
+      "aplicaciones": [
+        "Predicción de texto",
+        "Análisis de series temporales",
+        "Traducción"
+      ]
+    },
+    {
+      "id": "generative_ai",
+      "nombre": "IA Generativa",
+      "nombre_en": "Generative AI",
+      "categoria": "Aplicaciones",
+      "descripcion": "Sistemas de IA capaces de crear nuevo contenido (texto, imágenes, audio, código) aprendiendo patrones de datos existentes y generando muestras que siguen distribuciones similares.",
+      "principios_clave": [
+        "Creación, no solo clasificación",
+        "Aprendizaje de distribuciones",
+        "Muestreo de variaciones",
+        "Condicionamiento por instrucciones"
+      ],
+      "metafora_sugerida": {
+        "P1": "GANs, VAEs, diffusion y RLHF",
+        "P2": "ChatGPT inventa, DALL-E imagina",
+        "P3": "Robot que inventa cuentos"
+      },
+      "aplicaciones": [
+        "ChatGPT, Claude",
+        "DALL-E, Midjourney",
+        "Generación de código"
+      ]
+    },
+    {
+      "id": "ai_ethics",
+      "nombre": "Ética en IA",
+      "nombre_en": "AI Ethics",
+      "categoria": "Sociedad",
+      "descripcion": "Marco de principios y prácticas para el desarrollo y uso responsable de sistemas de IA, abordando cuestiones de sesgo, transparencia, privacidad, rendición de cuentas e impacto social.",
+      "principios_clave": [
+        "Sesgo: datos pueden discriminar",
+        "Transparencia: derecho a entender",
+        "Responsabilidad: alguien responde",
+        "Impacto social: empleo, privacidad"
+      ],
+      "metafora_sugerida": {
+        "P1": "Fairness metrics y alineación",
+        "P2": "¿Puede un algoritmo ser injusto?",
+        "P3": "¿Está bien que robots decidan?"
+      },
+      "aplicaciones": [
+        "Políticas de IA",
+        "Auditoría de algoritmos",
+        "Diseño responsable"
+      ]
+    }
+  ]
+}

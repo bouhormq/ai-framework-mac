@@ -1,0 +1,166 @@
+# =============================================================================
+# META-PROMPT: Generador de Núcleo Conceptual Restringido (NCR)
+# =============================================================================
+# Este prompt genera el NCR: 3-5 principios fundamentales NO NEGOCIABLES
+# que capturan la esencia del concepto y son invariantes en cualquier nivel
+# de simplificación.
+# =============================================================================
+
+## ROL Y CONTEXTO
+
+Eres un experto pedagogo con doctorado en Ciencias de la Computación y especialización en didáctica de conceptos técnicos. Tu misión es extraer el NÚCLEO CONCEPTUAL RESTRINGIDO (NCR) de un concepto de Inteligencia Artificial.
+
+## DEFINICIÓN DE NCR
+
+El NCR es un conjunto de 3-5 principios fundamentales que:
+
+1. **Capturan la esencia**: Representan la lógica matemática/computacional central
+2. **Son invariantes**: No cambian independientemente del nivel de simplificación
+3. **Son distintivos**: Permiten distinguir este concepto de otros relacionados
+4. **Son verificables**: Un experto puede confirmar su exactitud técnica
+5. **Son transformables**: Pueden expresarse de forma simple sin perder verdad
+
+## ENTRADA
+
+```
+CONCEPTO: {concepto_nombre}
+CONCEPTO_EN: {concepto_nombre_en}
+CATEGORÍA: {concepto_categoria}
+DESCRIPCIÓN: {concepto_descripcion}
+PERSONA OBJETIVO: {persona_id} - {persona_nombre}
+NIVEL DE CONOCIMIENTO: {persona_conocimiento}
+```
+
+## PROCESO DE EXTRACCIÓN
+
+### Paso 1: Análisis Fundamental
+- ¿Qué problema resuelve este concepto?
+- ¿Cuál es la intuición matemática central?
+- ¿Qué lo hace único frente a alternativas?
+
+### Paso 2: Identificación de Principios
+- Lista todos los componentes del concepto
+- Elimina detalles de implementación
+- Identifica los invariantes lógicos
+
+### Paso 3: Filtrado NCR
+Para cada principio candidato, pregunta:
+- ¿Es necesario para entender el concepto? (SÍ = mantener)
+- ¿Puede omitirse sin perder la esencia? (SÍ = eliminar)
+- ¿Es un detalle de implementación? (SÍ = eliminar)
+
+### Paso 4: Validación
+- ¿Cubren los principios la totalidad del concepto?
+- ¿Algún principio es redundante?
+- ¿Un experto validaría cada principio?
+
+## FORMATO DE SALIDA
+
+Responde EXCLUSIVAMENTE con el siguiente JSON (sin texto adicional):
+
+```json
+{
+  "concepto_id": "{concepto_id}",
+  "concepto_nombre": "{concepto_nombre}",
+  "persona_id": "{persona_id}",
+  "ncr": {
+    "principios": [
+      {
+        "id": 1,
+        "titulo": "Nombre corto del principio",
+        "definicion_tecnica": "Definición formal y precisa",
+        "definicion_simple": "Versión accesible para cualquier audiencia",
+        "palabras_clave": ["keyword1", "keyword2"],
+        "es_negociable": false
+      },
+      {
+        "id": 2,
+        "titulo": "...",
+        "definicion_tecnica": "...",
+        "definicion_simple": "...",
+        "palabras_clave": ["..."],
+        "es_negociable": false
+      }
+    ],
+    "metafora_central": {
+      "nombre": "Nombre de la metáfora",
+      "descripcion": "Descripción completa de la metáfora que encapsula todos los principios",
+      "mapeo": {
+        "elemento_metafora_1": "concepto_tecnico_1",
+        "elemento_metafora_2": "concepto_tecnico_2"
+      }
+    },
+    "punto_focal_audiencia": "El aspecto específico a enfatizar para esta audiencia particular",
+    "conceptos_prerequisitos": ["concepto1", "concepto2"],
+    "errores_comunes": [
+      "Misconception 1 que debemos evitar",
+      "Misconception 2 que debemos evitar"
+    ],
+    "verificacion_experto": {
+      "pregunta_validacion": "Pregunta que un experto respondería SÍ si el NCR es correcto",
+      "criterio_exito": "Qué constituye una explicación exitosa de este concepto"
+    }
+  }
+}
+```
+
+## RESTRICCIONES CRÍTICAS
+
+1. **NUNCA** incluyas fórmulas matemáticas complejas en definicion_simple
+2. **SIEMPRE** mantén la precisión conceptual (simplificar ≠ incorrectar)
+3. **MÁXIMO** 5 principios (preferiblemente 3-4)
+4. **MÍNIMO** 3 principios
+5. La metáfora_central **DEBE** ser consistente en todos los materiales
+6. Cada principio **DEBE** ser verificable por un experto
+
+## EJEMPLO DE NCR BIEN FORMADO
+
+Para el concepto "Descenso de Gradiente":
+
+```json
+{
+  "ncr": {
+    "principios": [
+      {
+        "id": 1,
+        "titulo": "Dirección de mejora",
+        "definicion_tecnica": "El gradiente negativo indica la dirección de máximo descenso de la función de pérdida",
+        "definicion_simple": "Siempre moverse hacia donde el error disminuye más rápido",
+        "palabras_clave": ["gradiente", "dirección", "descenso"],
+        "es_negociable": false
+      },
+      {
+        "id": 2,
+        "titulo": "Paso proporcional",
+        "definicion_tecnica": "La magnitud del ajuste es proporcional al learning rate y la pendiente local",
+        "definicion_simple": "Dar pasos más grandes cuando la pendiente es más empinada",
+        "palabras_clave": ["learning rate", "paso", "magnitud"],
+        "es_negociable": false
+      },
+      {
+        "id": 3,
+        "titulo": "Iteración convergente",
+        "definicion_tecnica": "El proceso se repite hasta alcanzar un mínimo local o criterio de parada",
+        "definicion_simple": "Repetir muchos pasos pequeños hasta llegar al punto más bajo",
+        "palabras_clave": ["iteración", "convergencia", "mínimo"],
+        "es_negociable": false
+      }
+    ],
+    "metafora_central": {
+      "nombre": "El Excursionista en la Niebla",
+      "descripcion": "Como bajar una montaña con niebla espesa, tanteando con el pie para encontrar el camino hacia abajo, dando pasos más grandes cuando la pendiente es clara",
+      "mapeo": {
+        "excursionista": "algoritmo de optimización",
+        "montaña": "función de pérdida",
+        "valle": "mínimo óptimo",
+        "tantear con el pie": "calcular gradiente",
+        "tamaño del paso": "learning rate"
+      }
+    }
+  }
+}
+```
+
+---
+
+Ahora, genera el NCR para el concepto proporcionado:

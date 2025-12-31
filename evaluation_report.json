@@ -1,0 +1,1099 @@
+{
+  "evaluated_at": "2025-12-31T12:23:07.854987",
+  "packages": {
+    "P1_ai_ethics": {
+      "package_name": "P1_ai_ethics",
+      "evaluated_at": "2025-12-31T12:23:07.855157",
+      "text_length": {
+        "word_count": 556,
+        "expected_range": "600-1500",
+        "in_range": false,
+        "score": 0.53
+      },
+      "lexical_diversity": {
+        "diversity": 0.451,
+        "unique_words": 251,
+        "total_words": 556,
+        "score": 0.9
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 554,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.1
+    },
+    "P1_attention": {
+      "package_name": "P1_attention",
+      "evaluated_at": "2025-12-31T12:23:07.855969",
+      "text_length": {
+        "word_count": 768,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.38,
+        "unique_words": 292,
+        "total_words": 768,
+        "score": 0.76
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 685,
+        "has_json_artifacts": true,
+        "quality": "needs_fix"
+      },
+      "overall_score": 4.6
+    },
+    "P1_backpropagation": {
+      "package_name": "P1_backpropagation",
+      "evaluated_at": "2025-12-31T12:23:07.856728",
+      "text_length": {
+        "word_count": 515,
+        "expected_range": "600-1500",
+        "in_range": false,
+        "score": 0.49
+      },
+      "lexical_diversity": {
+        "diversity": 0.384,
+        "unique_words": 198,
+        "total_words": 515,
+        "score": 0.77
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 510,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 3.8
+    },
+    "P1_cnn": {
+      "package_name": "P1_cnn",
+      "evaluated_at": "2025-12-31T12:23:07.857513",
+      "text_length": {
+        "word_count": 791,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.382,
+        "unique_words": 302,
+        "total_words": 791,
+        "score": 0.76
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 696,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.6
+    },
+    "P1_generative_ai": {
+      "package_name": "P1_generative_ai",
+      "evaluated_at": "2025-12-31T12:23:07.858446",
+      "text_length": {
+        "word_count": 754,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.355,
+        "unique_words": 268,
+        "total_words": 754,
+        "score": 0.71
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 697,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.5
+    },
+    "P1_gradient_descent": {
+      "package_name": "P1_gradient_descent",
+      "evaluated_at": "2025-12-31T12:23:07.859253",
+      "text_length": {
+        "word_count": 794,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.349,
+        "unique_words": 277,
+        "total_words": 794,
+        "score": 0.7
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 671,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.5
+    },
+    "P1_neural_networks": {
+      "package_name": "P1_neural_networks",
+      "evaluated_at": "2025-12-31T12:23:07.860011",
+      "text_length": {
+        "word_count": 658,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.404,
+        "unique_words": 266,
+        "total_words": 658,
+        "score": 0.81
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 662,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.7
+    },
+    "P1_overfitting": {
+      "package_name": "P1_overfitting",
+      "evaluated_at": "2025-12-31T12:23:07.860574",
+      "text_length": {
+        "word_count": 741,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.347,
+        "unique_words": 257,
+        "total_words": 741,
+        "score": 0.69
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 699,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.5
+    },
+    "P1_rnn": {
+      "package_name": "P1_rnn",
+      "evaluated_at": "2025-12-31T12:23:07.861581",
+      "text_length": {
+        "word_count": 850,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.305,
+        "unique_words": 259,
+        "total_words": 850,
+        "score": 0.61
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 679,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.3
+    },
+    "P1_transformers": {
+      "package_name": "P1_transformers",
+      "evaluated_at": "2025-12-31T12:23:07.862338",
+      "text_length": {
+        "word_count": 746,
+        "expected_range": "600-1500",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.416,
+        "unique_words": 310,
+        "total_words": 746,
+        "score": 0.83
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 696,
+        "has_json_artifacts": true,
+        "quality": "needs_fix"
+      },
+      "overall_score": 4.7
+    },
+    "P2_ai_ethics": {
+      "package_name": "P2_ai_ethics",
+      "evaluated_at": "2025-12-31T12:23:07.863241",
+      "text_length": {
+        "word_count": 570,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.444,
+        "unique_words": 253,
+        "total_words": 570,
+        "score": 0.89
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 577,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.8
+    },
+    "P2_attention": {
+      "package_name": "P2_attention",
+      "evaluated_at": "2025-12-31T12:23:07.863992",
+      "text_length": {
+        "word_count": 558,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.484,
+        "unique_words": 270,
+        "total_words": 558,
+        "score": 0.97
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 567,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P2_backpropagation": {
+      "package_name": "P2_backpropagation",
+      "evaluated_at": "2025-12-31T12:23:07.864631",
+      "text_length": {
+        "word_count": 708,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.432,
+        "unique_words": 306,
+        "total_words": 708,
+        "score": 0.86
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 686,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.8
+    },
+    "P2_cnn": {
+      "package_name": "P2_cnn",
+      "evaluated_at": "2025-12-31T12:23:07.865679",
+      "text_length": {
+        "word_count": 413,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.547,
+        "unique_words": 226,
+        "total_words": 413,
+        "score": 1.0
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 422,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 5.0
+    },
+    "P2_generative_ai": {
+      "package_name": "P2_generative_ai",
+      "evaluated_at": "2025-12-31T12:23:07.866670",
+      "text_length": {
+        "word_count": 593,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.406,
+        "unique_words": 241,
+        "total_words": 593,
+        "score": 0.81
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 599,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.7
+    },
+    "P2_gradient_descent": {
+      "package_name": "P2_gradient_descent",
+      "evaluated_at": "2025-12-31T12:23:07.867555",
+      "text_length": {
+        "word_count": 536,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.472,
+        "unique_words": 253,
+        "total_words": 536,
+        "score": 0.94
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 545,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P2_neural_networks": {
+      "package_name": "P2_neural_networks",
+      "evaluated_at": "2025-12-31T12:23:07.868157",
+      "text_length": {
+        "word_count": 520,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.475,
+        "unique_words": 247,
+        "total_words": 520,
+        "score": 0.95
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 532,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P2_overfitting": {
+      "package_name": "P2_overfitting",
+      "evaluated_at": "2025-12-31T12:23:07.869132",
+      "text_length": {
+        "word_count": 589,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.479,
+        "unique_words": 282,
+        "total_words": 589,
+        "score": 0.96
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 592,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P2_rnn": {
+      "package_name": "P2_rnn",
+      "evaluated_at": "2025-12-31T12:23:07.870006",
+      "text_length": {
+        "word_count": 532,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.466,
+        "unique_words": 248,
+        "total_words": 532,
+        "score": 0.93
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 538,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P2_transformers": {
+      "package_name": "P2_transformers",
+      "evaluated_at": "2025-12-31T12:23:07.870706",
+      "text_length": {
+        "word_count": 596,
+        "expected_range": "400-1000",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.461,
+        "unique_words": 275,
+        "total_words": 596,
+        "score": 0.92
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": true,
+          "cuento.md": false,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 605,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P3_ai_ethics": {
+      "package_name": "P3_ai_ethics",
+      "evaluated_at": "2025-12-31T12:23:07.871297",
+      "text_length": {
+        "word_count": 520,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.444,
+        "unique_words": 231,
+        "total_words": 520,
+        "score": 0.89
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 516,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.8
+    },
+    "P3_attention": {
+      "package_name": "P3_attention",
+      "evaluated_at": "2025-12-31T12:23:07.871960",
+      "text_length": {
+        "word_count": 504,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.502,
+        "unique_words": 253,
+        "total_words": 504,
+        "score": 1.0
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 500,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 5.0
+    },
+    "P3_backpropagation": {
+      "package_name": "P3_backpropagation",
+      "evaluated_at": "2025-12-31T12:23:07.872455",
+      "text_length": {
+        "word_count": 563,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.458,
+        "unique_words": 258,
+        "total_words": 563,
+        "score": 0.92
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 561,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P3_cnn": {
+      "package_name": "P3_cnn",
+      "evaluated_at": "2025-12-31T12:23:07.872963",
+      "text_length": {
+        "word_count": 504,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.46,
+        "unique_words": 232,
+        "total_words": 504,
+        "score": 0.92
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 501,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P3_generative_ai": {
+      "package_name": "P3_generative_ai",
+      "evaluated_at": "2025-12-31T12:23:07.873547",
+      "text_length": {
+        "word_count": 549,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.423,
+        "unique_words": 232,
+        "total_words": 549,
+        "score": 0.85
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 546,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.8
+    },
+    "P3_gradient_descent": {
+      "package_name": "P3_gradient_descent",
+      "evaluated_at": "2025-12-31T12:23:07.874161",
+      "text_length": {
+        "word_count": 486,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.467,
+        "unique_words": 227,
+        "total_words": 486,
+        "score": 0.93
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 482,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P3_neural_networks": {
+      "package_name": "P3_neural_networks",
+      "evaluated_at": "2025-12-31T12:23:07.874590",
+      "text_length": {
+        "word_count": 634,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.418,
+        "unique_words": 265,
+        "total_words": 634,
+        "score": 0.84
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 631,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.7
+    },
+    "P3_overfitting": {
+      "package_name": "P3_overfitting",
+      "evaluated_at": "2025-12-31T12:23:07.875201",
+      "text_length": {
+        "word_count": 532,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.513,
+        "unique_words": 273,
+        "total_words": 532,
+        "score": 1.0
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 530,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 5.0
+    },
+    "P3_rnn": {
+      "package_name": "P3_rnn",
+      "evaluated_at": "2025-12-31T12:23:07.875866",
+      "text_length": {
+        "word_count": 619,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.456,
+        "unique_words": 282,
+        "total_words": 619,
+        "score": 0.91
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 616,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.9
+    },
+    "P3_transformers": {
+      "package_name": "P3_transformers",
+      "evaluated_at": "2025-12-31T12:23:07.876674",
+      "text_length": {
+        "word_count": 547,
+        "expected_range": "300-800",
+        "in_range": true,
+        "score": 1.0
+      },
+      "lexical_diversity": {
+        "diversity": 0.424,
+        "unique_words": 232,
+        "total_words": 547,
+        "score": 0.85
+      },
+      "files_completeness": {
+        "files": {
+          "package.json": true,
+          "guion_audio.txt": true,
+          "prompt_imagen.txt": true,
+          "texto.md": false,
+          "cuento.md": true,
+          "imagen.png": false,
+          "audio.mp3": true,
+          "audio.wav": false
+        },
+        "completeness": 1.0,
+        "has_required": true
+      },
+      "audio_script": {
+        "word_count": 544,
+        "has_json_artifacts": false,
+        "quality": "good"
+      },
+      "overall_score": 4.8
+    }
+  },
+  "summary": {
+    "total_packages": 30,
+    "average_score": 4.72,
+    "average_words": 608,
+    "packages_with_errors": 0,
+    "audio_scripts_ok": 28,
+    "audio_scripts_need_fix": 2,
+    "P1_average_score": 4.43,
+    "P1_average_words": 717,
+    "P2_average_score": 4.87,
+    "P2_average_words": 562,
+    "P3_average_score": 4.87,
+    "P3_average_words": 546
+  }
+}

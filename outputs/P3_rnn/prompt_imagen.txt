@@ -1,0 +1,7 @@
+PROMPT PRINCIPAL:
+Children's book watercolor illustration about Redes Recurrentes, cute friendly robot named Pixel, soft pastel colors, whimsical storybook style, magical atmosphere, warm lighting
+
+PROMPT NEGATIVO:
+scary, dark, realistic, violence, black image, horror, sad, text
+
+ESTILO: educational illustration

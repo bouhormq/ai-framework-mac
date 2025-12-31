@@ -1,0 +1,7 @@
+PROMPT PRINCIPAL:
+Technical scientific diagram of Mecanismo de Atención, academic illustration style, clean vector graphics, white background, labeled components, neural network visualization, professional scientific illustration, high quality
+
+PROMPT NEGATIVO:
+cartoon, childish, blurry, low quality, dark, black image, text, watermark
+
+ESTILO: educational illustration
